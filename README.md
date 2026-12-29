@@ -13,4 +13,4 @@ auth_con_hora.log contiene registros ficticios de prueba.
 Asume registros en orden cronológico y del mismo día.
 
 ## Aprendizajes
-Las carpetas leccion*.py muestran el avance paso a paso.
+Las carpetas leccion#.py muestran el avance paso a paso.

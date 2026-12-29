@@ -10,7 +10,8 @@ for linea in lineas:
         ip = palabras[posicion + 1]
         conteo[ip] = conteo.get(ip, 0) + 1
 
-UMBRAL = 2 
+# Mínimo de intentos fallidos por IP para generar una alerta
+UMBRAL = 3
 
 for ip, cantidad in conteo.items():
     if cantidad >= UMBRAL:
